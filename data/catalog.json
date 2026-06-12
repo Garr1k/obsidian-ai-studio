@@ -1,0 +1,1940 @@
+{
+  "stats": {
+    "total_projects": 52,
+    "categories": {
+      "rag_apps": 11,
+      "ai_agents": 30,
+      "multimodal": 6,
+      "OCR": 3,
+      "audio": 2
+    },
+    "top_tags": [
+      [
+        "Agents",
+        36
+      ],
+      [
+        "OCR/Documents",
+        20
+      ],
+      [
+        "RAG",
+        16
+      ],
+      [
+        "Multimodal",
+        13
+      ],
+      [
+        "Research",
+        12
+      ],
+      [
+        "Business MVP",
+        11
+      ],
+      [
+        "Local-first",
+        6
+      ]
+    ],
+    "recommended": [
+      "hybrid_rag_system",
+      "research_team",
+      "youtube_transcript_rag",
+      "competitive_intelligence_agent",
+      "ai_customer_support_agent",
+      "multimodal_rag",
+      "startup_analyst"
+    ]
+  },
+  "projects": [
+    {
+      "name": "hybrid_rag_system",
+      "title": "Hybrid RAG System",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/hybrid_rag_system",
+      "readme_path": "rag_apps/hybrid_rag_system/README.md",
+      "description": "> Combines knowledge graph retrieval and vector retrieval into a unified pipeline for answering complex questions over your own documents. Hybrid RAG System dual-indexes every uploaded document: a knowledge graph captures named entities and their relationships, while a vector store captures semantic meaning at the chunk level. When a question is asked, both ",
+      "python_files": 10,
+      "file_count": 14,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "mistralai",
+        "chromadb",
+        "langchain-text-splitters",
+        "networkx",
+        "pypdf",
+        "python-dotenv",
+        "requests",
+        "numpy"
+      ],
+      "env_keys": [
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "OCR/Documents"
+      ],
+      "recommended_reason": "Сильная основа для базы знаний: vector + graph retrieval.",
+      "complexity": "средняя",
+      "score": 26
+    },
+    {
+      "name": "rag_agent_with_database_routing",
+      "title": "RAG Agent with Database Routing",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/rag_agent_with_database_routing",
+      "readme_path": "rag_apps/rag_agent_with_database_routing/README.md",
+      "description": "> A RAG system that intelligently routes queries across three specialized databases covering product information, customer support, and financial data. When no relevant documents are found, a fallback agent performs live web research to still return a useful answer.",
+      "python_files": 8,
+      "file_count": 13,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "rag-agent-with-database-routing",
+        "0.1.0",
+        "openai",
+        "pypdf",
+        "qdrant-client",
+        "ddgs",
+        "streamlit",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "Agents",
+        "Research",
+        "OCR/Documents",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 24
+    },
+    {
+      "name": "research_team",
+      "title": "Research Team",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/research_team",
+      "readme_path": "ai_agents/research_team/README.md",
+      "description": "> Multi-agent research system that combines web search and internal document knowledge into structured reports Research Team is a two-agent AI system that tackles deep research questions by splitting work between specialists. Seek searches the web for external information while Scout looks through local documents. A team leader powered by **MiniMax M2.5** co",
+      "python_files": 6,
+      "file_count": 13,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "research-team",
+        "0.1.0",
+        "agno",
+        "openai",
+        "ddgs",
+        "gradio",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "OPENROUTER_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Agents",
+        "Research",
+        "OCR/Documents",
+        "Local-first"
+      ],
+      "recommended_reason": "Подходит как ядро исследовательского ассистента.",
+      "complexity": "средняя",
+      "score": 23
+    },
+    {
+      "name": "youtube_transcript_rag",
+      "title": "YouTube Transcript RAG",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/youtube_transcript_rag",
+      "readme_path": "rag_apps/youtube_transcript_rag/README.md",
+      "description": "> Chat with any YouTube video using local transcription and semantic search powered by Mistral AI. Paste a YouTube URL, and the app downloads the audio, transcribes it locally with Whisper, and stores the transcript as embeddings in ChromaDB. You can then ask questions in a chat interface and get answers grounded in the video content, complete with clickable",
+      "python_files": 1,
+      "file_count": 5,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "yt-dlp",
+        "openai-whisper",
+        "chromadb",
+        "sentence-transformers",
+        "langchain-mistralai",
+        "langchain-core",
+        "python-dotenv",
+        "torch"
+      ],
+      "env_keys": [
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "Multimodal",
+        "Local-first"
+      ],
+      "recommended_reason": "Практичный модуль для обучения и конспектов по видео.",
+      "complexity": "низкая",
+      "score": 22
+    },
+    {
+      "name": "competitive_intelligence_agent",
+      "title": "Competitive Intelligence Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/competitive_intelligence_agent",
+      "readme_path": "ai_agents/competitive_intelligence_agent/README.md",
+      "description": "A multi-agent AI system that generates strategic sales battlecards by analyzing competitors through the unique lens of your own business context. The **Competitive Intelligence Agent** solves the \"generic research\" problem by moving away from broad, impersonal reports. Instead of searching the web for everything about a competitor, this system uses specializ",
+      "python_files": 2,
+      "file_count": 8,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "competitive-intelligence-agent",
+        "0.1.0",
+        "README.md",
+        "crewai",
+        "crewai-tools",
+        "google-generativeai",
+        "gradio",
+        "langchain-google-genai",
+        "python-dotenv",
+        "tavily-python"
+      ],
+      "env_keys": [
+        "GEMINI_API_KEY",
+        "TAVILY_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Agents",
+        "Research",
+        "Business MVP"
+      ],
+      "recommended_reason": "Хорошая база для sales/market intelligence и battlecards.",
+      "complexity": "низкая",
+      "score": 21
+    },
+    {
+      "name": "ai_customer_support_agent",
+      "title": "CartMate: AI Customer Support Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/ai_customer_support_agent",
+      "readme_path": "ai_agents/ai_customer_support_agent/README.md",
+      "description": "> A memory-powered e-commerce support agent that remembers your customers across every session. CartMate is a conversational support agent for NovaMart built with Streamlit and Mem0. It greets returning users by name, recalls their past orders and reported issues, and picks up conversations exactly where they left off, persisting memory even after the app re",
+      "python_files": 1,
+      "file_count": 5,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "mem0ai",
+        "langchain",
+        "langchain-mistralai",
+        "langchain-core",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "MEM0_API_KEY",
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Business MVP"
+      ],
+      "recommended_reason": "Коммерчески понятный customer support MVP.",
+      "complexity": "низкая",
+      "score": 20
+    },
+    {
+      "name": "multimodal_rag",
+      "title": "Multimodal RAG",
+      "category": "multimodal",
+      "relative_path": "multimodal/multimodal_rag",
+      "readme_path": "multimodal/multimodal_rag/README.md",
+      "description": "> A RAG system that ingests text, URLs, PDFs, images, audio, and video into a shared ChromaDB index and answers questions with grounded citations. For image, audio, and video sources, the original file is passed directly to Gemini 3 Flash at query time for truly multimodal answers.",
+      "python_files": 2,
+      "file_count": 7,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "multimodal-rag",
+        "0.1.0",
+        "google-genai",
+        "langchain",
+        "langchain-community",
+        "langchain-core",
+        "langchain-text-splitters",
+        "chromadb",
+        "pypdf",
+        "httpx",
+        "beautifulsoup4",
+        "streamlit",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GOOGLE_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "OCR/Documents",
+        "Multimodal"
+      ],
+      "recommended_reason": "Перспективная база для персонального multimodal knowledge assistant.",
+      "complexity": "низкая",
+      "score": 19
+    },
+    {
+      "name": "startup_analyst",
+      "title": "Startup Analyst",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/startup_analyst",
+      "readme_path": "ai_agents/startup_analyst/README.md",
+      "description": "> Elite startup due-diligence agent that scrapes company websites and produces investment-grade reports Startup Analyst is a single-agent AI system that takes a company name and URL, crawls its website, and generates a structured report covering market position, financials, team, risks, and strategic recommendations.",
+      "python_files": 2,
+      "file_count": 8,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "startup-analyst",
+        "0.1.0",
+        "agno",
+        "openai",
+        "firecrawl-py",
+        "gradio",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "OPENROUTER_API_KEY",
+        "FIRECRAWL_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "recommended_reason": "Высокая ценность для анализа стартап-идей и due diligence.",
+      "complexity": "низкая",
+      "score": 17
+    },
+    {
+      "name": "graphrag_knowledge_system",
+      "title": "GraphRAG Knowledge System",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/graphrag_knowledge_system",
+      "readme_path": "rag_apps/graphrag_knowledge_system/README.md",
+      "description": "> Upload documents, build a local knowledge graph, and ask complex questions answered by Mistral AI with entity and relationship context. GraphRAG Knowledge System implements Microsoft's GraphRAG methodology as a fully local Streamlit application. Documents are chunked and processed through an entity-extraction pipeline powered by Mistral Small 4. Extracted ",
+      "python_files": 9,
+      "file_count": 13,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "python-dotenv",
+        "langchain",
+        "langchain-community",
+        "pypdf",
+        "chromadb",
+        "langchain-mistralai",
+        "requests",
+        "numpy",
+        "networkx",
+        "pandas",
+        "tiktoken",
+        "langchain-text-splitters",
+        "langchain-ollama"
+      ],
+      "env_keys": [
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "OCR/Documents",
+        "Local-first"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 16
+    },
+    {
+      "name": "glm_ocr_pro",
+      "title": "GLM-OCR Pro 🧾",
+      "category": "multimodal",
+      "relative_path": "multimodal/glm_ocr_pro",
+      "readme_path": "multimodal/glm_ocr_pro/README.md",
+      "description": "**GLM-OCR Pro** is a high-performance, local-first Streamlit application designed for structured document extraction. It leverages the **GLM-OCR** model via Ollama to transform images and PDFs into cleanly formatted Markdown in real-time. GLM-OCR Pro solves the problem of extracting structured text from documents without sending sensitive data to external AP",
+      "python_files": 3,
+      "file_count": 7,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "pypdfium2",
+        "pillow"
+      ],
+      "env_keys": [],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "OCR/Documents",
+        "Multimodal",
+        "Local-first"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 15
+    },
+    {
+      "name": "rock_music_rag",
+      "title": "Rock Music RAG",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/rock_music_rag",
+      "readme_path": "rag_apps/rock_music_rag/README.md",
+      "description": "> A retrieval-augmented generation app that lets users build a custom rock music knowledge base from Wikipedia. Add any band, ask questions across all of them, and get sourced answers powered by BM25 retrieval. Instead of guessing what Gemma 4 knows about rock music, this app fetches real Wikipedia pages for any band you choose, indexes them with BM25, and r",
+      "python_files": 2,
+      "file_count": 7,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "rock-music-rag",
+        "0.1.0",
+        "google-genai",
+        "rank-bm25",
+        "wikipedia",
+        "streamlit",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GOOGLE_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 13
+    },
+    {
+      "name": "clinical_rag_with_ade",
+      "title": "🏥 Clinical RAG with ADE",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/clinical_rag_with_ade",
+      "readme_path": "rag_apps/clinical_rag_with_ade/README.md",
+      "description": "Clinical documents like trial results, lab reports, and prescribing information are difficult for traditional RAG systems to process. Standard PDF parsers \"flatten\" the text, destroying the structure of multi-column layouts and dense medical tables. This project solves the **Ingestion Bottleneck** by using **LandingAI’s Agentic Document Extraction (ADE)**. A",
+      "python_files": 4,
+      "file_count": 11,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "clinical-rag-with-ade",
+        "0.1.0",
+        "README.md",
+        "chromadb",
+        "landingai-ade",
+        "langchain",
+        "langchain-chroma",
+        "langchain-core",
+        "langchain-mistralai",
+        "mistralai",
+        "pydantic",
+        "python-dotenv",
+        "streamlit"
+      ],
+      "env_keys": [
+        "VISION_AGENT_API_KEY",
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "Agents",
+        "OCR/Documents"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 12
+    },
+    {
+      "name": "hyde_rag",
+      "title": "HyDE RAG",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/hyde_rag",
+      "readme_path": "rag_apps/hyde_rag/README.md",
+      "description": "> A retrieval-augmented generation pipeline that applies Hypothetical Document Embeddings (HyDE) to improve retrieval quality over standard query-embedding approaches. Standard RAG embeds the user's raw query and uses it to search the vector store. The problem: a short question and a long detailed answer live in very different regions of the embedding space,",
+      "python_files": 3,
+      "file_count": 8,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "hyde-rag",
+        "0.1.0",
+        "langchain",
+        "langchain-community",
+        "langchain-text-splitters",
+        "google-genai",
+        "chromadb",
+        "gradio",
+        "pypdf",
+        "numpy",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GOOGLE_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "RAG",
+        "OCR/Documents"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 12
+    },
+    {
+      "name": "reasoning_rag",
+      "title": "Reasoning RAG",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/reasoning_rag",
+      "readme_path": "rag_apps/reasoning_rag/README.md",
+      "description": "> Ask questions against any web source and get cited answers with a live, step-by-step reasoning trace. Reasoning RAG turns any URL into a queryable knowledge base and answers your questions with full transparency. It fetches and embeds the page into a vector store, retrieves the most relevant passages for each question, and reasons over them step by step. T",
+      "python_files": 3,
+      "file_count": 7,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "agno",
+        "openai",
+        "mistralai",
+        "chromadb",
+        "gradio",
+        "requests",
+        "beautifulsoup4",
+        "lxml",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY",
+        "ORQ_MODEL",
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "RAG",
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 12
+    },
+    {
+      "name": "vision_rag",
+      "title": "VisionRAG (Multimodal Search & VQA)",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/vision_rag",
+      "readme_path": "rag_apps/vision_rag/README.md",
+      "description": "A visual-first search engine that allows you to \"talk\" to your images and PDF documents. It combines visual similarity search with advanced Visual Question Answering (VQA). - **Visual Retrieval Augmented Generation (VisionRAG)**: Unlike text-only RAG, this system breaks down PDFs and images into visual segments and uses **Cohere Embed-v3** to find the most r",
+      "python_files": 2,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "cohere",
+        "openai",
+        "python-dotenv",
+        "PyMuPDF",
+        "Pillow",
+        "numpy",
+        "scikit-learn",
+        "requests"
+      ],
+      "env_keys": [
+        "OPENAI_API_KEY",
+        "COHERE_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "OCR/Documents",
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 12
+    },
+    {
+      "name": "agentic_rag_with_qwen_and_firecrawl",
+      "title": "PDF RAG Agent with Milvus, Agno, Qwen and FireCrawl",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/agentic_rag_with_qwen_and_firecrawl",
+      "readme_path": "rag_apps/agentic_rag_with_qwen_and_firecrawl/README.md",
+      "description": "A Streamlit application demonstrating a Retrieval-Augmented Generation (RAG) workflow using Qwen3:8b, Agno, Milvus, and FireCrawl for crawling through relevant websites. - Upload PDFs & process PDF documents. - Generate BGE embeddings (`bge-small-en-v1.5`). - Uses Qwen model (via Ollama) for LLM responses.",
+      "python_files": 1,
+      "file_count": 5,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "agno",
+        "aiohappyeyeballs",
+        "aiohttp",
+        "aiosignal",
+        "altair",
+        "annotated-types",
+        "anyio",
+        "async-timeout",
+        "attrs",
+        "blinker",
+        "cachetools",
+        "certifi",
+        "charset-normalizer",
+        "click",
+        "colorama",
+        "docstring_parser",
+        "exceptiongroup",
+        "filelock",
+        "firecrawl-py",
+        "frozenlist",
+        "fsspec",
+        "gitdb",
+        "GitPython",
+        "grpcio",
+        "h11",
+        "httpcore",
+        "httpx",
+        "huggingface-hub",
+        "idna",
+        "Jinja2"
+      ],
+      "env_keys": [
+        "OPENAI_API_KEY",
+        "FIRECRAWL_API_KEY"
+      ],
+      "ui": [
+        "Python app"
+      ],
+      "tags": [
+        "RAG",
+        "Agents",
+        "OCR/Documents",
+        "Local-first"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 11
+    },
+    {
+      "name": "latex_formula_ocr",
+      "title": "LaTeX Formula OCR — Extract and render math formulas from images using local AI",
+      "category": "OCR",
+      "relative_path": "OCR/latex_formula_ocr",
+      "readme_path": "OCR/latex_formula_ocr/README.md",
+      "description": "Reading mathematical formulas from images or scanned documents is tedious and error-prone when done by hand. This tool solves that by running a vision-language model entirely on your machine — no cloud services, no API keys — to detect every equation in an uploaded image or PDF and instantly render it in a polished, browser-native display.",
+      "python_files": 1,
+      "file_count": 3,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "requests",
+        "Pillow",
+        "PyMuPDF"
+      ],
+      "env_keys": [],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "OCR/Documents",
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 10
+    },
+    {
+      "name": "agentic_rag_with_o3_mini_and_duckduckgo",
+      "title": "PDF RAG Agent using Milvus, Agno, OpenAI & DuckDuckGo",
+      "category": "rag_apps",
+      "relative_path": "rag_apps/agentic_rag_with_o3_mini_and_duckduckgo",
+      "readme_path": "rag_apps/agentic_rag_with_o3_mini_and_duckduckgo/README.md",
+      "description": "A Streamlit application demonstrating a Retrieval-Augmented Generation (RAG) workflow using OpenAI (`gpt-4o-mini`), Agno, Milvus, and DuckDuckGo for web search. - OpenAI embeddings & chat completion (`gpt-4o-mini`). - Milvus vector store for semantic search. - Interactive Streamlit chat interface.",
+      "python_files": 1,
+      "file_count": 3,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "duckduckgo-search",
+        "google-genai",
+        "pymilvus",
+        "agno",
+        "streamlit",
+        "pypdf",
+        "pydantic"
+      ],
+      "env_keys": [],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "RAG",
+        "Agents",
+        "OCR/Documents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 9
+    },
+    {
+      "name": "image_question_answering",
+      "title": "Image Question Answering",
+      "category": "multimodal",
+      "relative_path": "multimodal/image_question_answering",
+      "readme_path": "multimodal/image_question_answering/README.md",
+      "description": "> Ask visual questions about any page of a PDF document, answered by Gemma 4 with thinking mode. Upload a PDF, select a page, and ask a natural-language question about its visual content. PyMuPDF renders each page into a high-quality image, which is sent alongside your question to Gemma 4 (`gemma-4-31b-it`) via the Gemini API. The model reasons over the rend",
+      "python_files": 1,
+      "file_count": 5,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "gradio",
+        "pymupdf",
+        "google-genai",
+        "pillow",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GOOGLE_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "OCR/Documents",
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 8
+    },
+    {
+      "name": "medical_document_parser",
+      "title": "Medical Document Parser",
+      "category": "multimodal",
+      "relative_path": "multimodal/medical_document_parser",
+      "readme_path": "multimodal/medical_document_parser/README.md",
+      "description": "> Extract a structured clinical profile from medical PDFs and images using Gemma 4 vision via Orq.ai. Medical Document Parser is a Gradio app that ingests lab reports, prescriptions, imaging results, and clinical notes. PyMuPDF classifies each PDF page as text or vision, routes content to the appropriate extraction path, and uses Gemma 4 (`gemma-4-31b-it`) v",
+      "python_files": 5,
+      "file_count": 10,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "gradio",
+        "openai",
+        "PyMuPDF",
+        "Pillow",
+        "python-dotenv",
+        "pydantic"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "OCR/Documents",
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 8
+    },
+    {
+      "name": "video_understanding_agent",
+      "title": "Video Understanding Agent",
+      "category": "multimodal",
+      "relative_path": "multimodal/video_understanding_agent",
+      "readme_path": "multimodal/video_understanding_agent/README.md",
+      "description": "> Paste a YouTube URL and get an AI-powered chapter summary, key takeaways, and action items — powered by Gemini 3 Flash. Video Understanding Agent lets you drop any public YouTube URL into a Streamlit interface and receive a structured breakdown of the video in seconds. Gemini 3 Flash reads the video natively through the Gemini API — no downloading, no tran",
+      "python_files": 1,
+      "file_count": 4,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "google-generativeai",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GEMINI_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 8
+    },
+    {
+      "name": "agentic_rag_system",
+      "title": "🔄 Self-Reflective Agentic RAG",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/agentic_rag_system",
+      "readme_path": "ai_agents/agentic_rag_system/README.md",
+      "description": "> A LangGraph-powered RAG system that grades its own retrieved context, rewrites the search query when needed, and only generates an answer once the context passes validation. Standard RAG pipelines retrieve context and generate an answer immediately, with no check on whether the retrieved chunks are actually relevant or sufficient. This leads to hallucinati",
+      "python_files": 2,
+      "file_count": 8,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "agentic-rag-system",
+        "0.1.0",
+        "README.md",
+        "chromadb",
+        "gradio",
+        "langchain",
+        "langchain-community",
+        "langchain-google-genai",
+        "langgraph",
+        "pypdf",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GEMINI_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "RAG",
+        "Agents",
+        "OCR/Documents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 6
+    },
+    {
+      "name": "agentic_sql_search",
+      "title": "🔍 Agentic SQL Search",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/agentic_sql_search",
+      "readme_path": "ai_agents/agentic_sql_search/README.md",
+      "description": "> Ask a question in plain English and this agent inspects the schema, writes the SQL, runs it, and returns a clear answer. A natural language to SQL agent that lets you query an e-commerce SQLite database in plain English, no SQL knowledge required. Instead of hardcoding SQL, the agent follows a deliberate three-step process before answering: it loads a SQL ",
+      "python_files": 3,
+      "file_count": 9,
+      "dependency_files": [
+        "pyproject.toml"
+      ],
+      "dependencies": [
+        "agentic-sql-search",
+        "0.1.0",
+        "README.md",
+        "streamlit",
+        "langchain",
+        "langchain-google-genai",
+        "langgraph",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GEMINI_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 6
+    },
+    {
+      "name": "github_intelligence_agent",
+      "title": "GitHub Intelligence Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/github_intelligence_agent",
+      "readme_path": "ai_agents/github_intelligence_agent/README.md",
+      "description": "> Research anything on GitHub through natural language, powered by Gemini 3 Flash and GitHub's official MCP server GitHub Intelligence Agent connects Gemini 3 Flash to GitHub's official MCP server through Haystack, giving you a conversational interface to the entire GitHub API. Ask it anything — surface trending repositories, profile a contributor, summarise",
+      "python_files": 2,
+      "file_count": 8,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "github-intelligence-agent",
+        "0.1.0",
+        "haystack-ai",
+        "google-genai-haystack",
+        "mcp-haystack",
+        "streamlit",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GEMINI_API_KEY",
+        "GITHUB_PAT"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 6
+    },
+    {
+      "name": "job_posting_agent",
+      "title": "Job Posting Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/job_posting_agent",
+      "readme_path": "ai_agents/job_posting_agent/README.md",
+      "description": "> Generate tailored job postings from a company name and role using DeepSeek V4 Flash on NVIDIA NIM. Job Posting Agent is a Streamlit app that turns a company name and job title into a complete, professional job posting. Three LangChain agents run in sequence: a Research Analyst gathers company context, a Job Requirements Specialist defines role skills and q",
+      "python_files": 7,
+      "file_count": 11,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "python-dotenv",
+        "langchain",
+        "langchain-openai",
+        "langchain-community",
+        "langchain-core",
+        "duckduckgo-search",
+        "openai",
+        "httpx"
+      ],
+      "env_keys": [
+        "NVIDIA_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 6
+    },
+    {
+      "name": "marketing_strategy_agent",
+      "title": "Marketing Strategy Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/marketing_strategy_agent",
+      "readme_path": "ai_agents/marketing_strategy_agent/README.md",
+      "description": "> Generate a full marketing campaign from a product description and target audience using three specialist AI agents working in sequence. A multi-agent system that develops comprehensive marketing campaigns from a product description and target audience. Three specialist agents work sequentially, each building on the previous output to produce a full campaig",
+      "python_files": 5,
+      "file_count": 10,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "marketing-strategy-agent",
+        "0.1.0",
+        "openai",
+        "httpx",
+        "gradio",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY",
+        "SERPER_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Agents",
+        "Research",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 6
+    },
+    {
+      "name": "stock_portfolio_analyst",
+      "title": "📈 Stock Portfolio Analyst",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/stock_portfolio_analyst",
+      "readme_path": "ai_agents/stock_portfolio_analyst/README.md",
+      "description": "> **Powered by [DeepSeek-V4-Flash](https://build.nvidia.com/deepseek-ai/deepseek-v4-flash) via NVIDIA API — fast, cost-efficient reasoning for real-time financial analysis** An AI-powered portfolio analysis agent that evaluates stock holdings using live market data. Enter your tickers, share counts, and average purchase prices, and the agent fetches real-tim",
+      "python_files": 2,
+      "file_count": 7,
+      "dependency_files": [
+        "pyproject.toml"
+      ],
+      "dependencies": [
+        "stock-portfolio-analyst",
+        "0.1.0",
+        "README.md",
+        "agno",
+        "openai",
+        "yfinance",
+        "ddgs",
+        "gradio",
+        "pandas",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "NVIDIA_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "RAG",
+        "Agents",
+        "Research",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 6
+    },
+    {
+      "name": "image_to_structured_data",
+      "title": "Image-to-Structured-Data Extractor (Mistral Large 3 + Instructor)",
+      "category": "OCR",
+      "relative_path": "OCR/image_to_structured_data",
+      "readme_path": "OCR/image_to_structured_data/README.md",
+      "description": "A high-fidelity, visual extraction framework that converts images into validated, structured JSON using Mistral Large 3 and Pydantic. This project demonstrates how to move beyond raw text OCR to **Structured Visual Extraction**. Instead of getting a messy block of text, this tool uses the `instructor` library to force the VLM (Vision Language Model) to outpu",
+      "python_files": 3,
+      "file_count": 7,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "mistralai",
+        "instructor",
+        "pydantic",
+        "streamlit",
+        "python-dotenv",
+        "pillow",
+        "eval_type_backport"
+      ],
+      "env_keys": [
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "OCR/Documents",
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 5
+    },
+    {
+      "name": "medical_prescription_digitizer",
+      "title": "Medical Prescription Digitizer",
+      "category": "OCR",
+      "relative_path": "OCR/medical_prescription_digitizer",
+      "readme_path": "OCR/medical_prescription_digitizer/README.md",
+      "description": "> Extract, structure, and validate handwritten or printed prescriptions using Mistral Large 3 and RxNorm. Upload a prescription image — handwritten or printed — and the app uses Mistral Large 3's vision capabilities to read and interpret it, including messy handwriting and medical abbreviations. Extracted drug names are then validated against the [RxNorm](ht",
+      "python_files": 4,
+      "file_count": 7,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "mistralai",
+        "pydantic",
+        "python-dotenv",
+        "requests",
+        "Pillow"
+      ],
+      "env_keys": [
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "OCR/Documents",
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 5
+    },
+    {
+      "name": "agentic-form-filler",
+      "title": "📝 Form-Fill AI: Pro Workspace",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/agentic-form-filler",
+      "readme_path": "ai_agents/agentic-form-filler/README.md",
+      "description": "A powerful, agentic form-filling application that uses **Landing AI** for Layout Parsing and **MiniMax M2.7** for multi-turn conversational data gathering. Features a cinematic \"Live Inking\" engine for visual document stamping and a full dual-pane audit workflow.",
+      "python_files": 4,
+      "file_count": 9,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "landingai-ade",
+        "streamlit",
+        "openai",
+        "python-dotenv",
+        "pandas",
+        "pymupdf"
+      ],
+      "env_keys": [
+        "VISION_AGENT_API_KEY",
+        "MINIMAX_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "OCR/Documents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 5
+    },
+    {
+      "name": "brand_monitor_agent",
+      "title": "Brand Monitor",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/brand_monitor_agent",
+      "readme_path": "ai_agents/brand_monitor_agent/README.md",
+      "description": "> Get a structured intelligence report on any brand across Web, YouTube, Twitter/X, and LinkedIn in a single run. Get a structured intelligence report on any brand across Web, YouTube, Twitter/X, and LinkedIn in a single run. Powered by [Scrapingdog](https://www.scrapingdog.com) for data collection and DeepSeek V4 Flash for analysis.",
+      "python_files": 5,
+      "file_count": 12,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "brand-monitor",
+        "0.1.0",
+        "openai",
+        "requests",
+        "html2text",
+        "streamlit",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "SCRAPINGDOG_API_KEY",
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 5
+    },
+    {
+      "name": "documentation_qna_agent",
+      "title": "Documentation QnA Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/documentation_qna_agent",
+      "readme_path": "ai_agents/documentation_qna_agent/README.md",
+      "description": "> Chat with any documentation by URL using Fetch MCP and DeepSeek V4 Flash on NVIDIA NIM. Documentation QnA Agent is a Streamlit application that lets you load documentation from any public URL and ask questions about it in natural language. The Fetch MCP server retrieves page content, a summary is generated automatically, and DeepSeek V4 Flash answers follo",
+      "python_files": 2,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "langchain",
+        "langchain-openai",
+        "langchain-mcp-adapters",
+        "mcp-server-fetch",
+        "python-dotenv",
+        "openai"
+      ],
+      "env_keys": [
+        "NVIDIA_API_KEY",
+        "NVIDIA_MODEL"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "OCR/Documents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 5
+    },
+    {
+      "name": "finagent",
+      "title": "Finagent - AI-Powered Financial Analysis Tool",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/finagent",
+      "readme_path": "ai_agents/finagent/README.md",
+      "description": "A sophisticated financial analysis system that leverages Google's Gemini AI and real-time market data to provide comprehensive stock analysis, automated code generation, and investment insights. - **Multi-Agent AI System**: Specialized agents for query parsing, code generation, and market analysis",
+      "python_files": 2,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "google-generativeai",
+        "mcp",
+        "yfinance",
+        "pandas",
+        "numpy",
+        "matplotlib",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "OPENAI_API_KEY"
+      ],
+      "ui": [],
+      "tags": [
+        "RAG",
+        "Agents",
+        "Research",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 5
+    },
+    {
+      "name": "multi_agent_research_assistant_ag2",
+      "title": "Multi-Agent Research Assistant with AG2",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/multi_agent_research_assistant_ag2",
+      "readme_path": "ai_agents/multi_agent_research_assistant_ag2/README.md",
+      "description": "A production-grade multi-agent research pipeline using [AG2](https://github.com/ag2ai/ag2) (formerly AutoGen). Three specialists collaborate under GroupChat with LLM-driven speaker selection to research any topic and produce a structured Markdown report. - Multi-agent collaboration (researcher, analyst, writer) under GroupChat",
+      "python_files": 7,
+      "file_count": 11,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "ag2",
+        "streamlit",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "OPENAI_API_KEY",
+        "OPENAI_BASE_URL",
+        "LLM_MODEL"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Research"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 5
+    },
+    {
+      "name": "travel_planner_agent",
+      "title": "Travel Planner Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/travel_planner_agent",
+      "readme_path": "ai_agents/travel_planner_agent/README.md",
+      "description": "**Your AI co-pilot for end-to-end trip planning - from weather and budget to packing lists and day-by-day itineraries.** Travel Planner Agent is a conversational travel assistant that helps you plan trips through natural language. Describe where you want to go, when, your budget, and what you enjoy - the agent gathers any missing details, researches your des",
+      "python_files": 2,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "langchain",
+        "langgraph",
+        "langchain-openai",
+        "langchain-core",
+        "openai",
+        "python-dotenv",
+        "requests",
+        "duckduckgo-search"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY",
+        "OPENWEATHER_API_KEY",
+        "EXCHANGERATE_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Research",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 5
+    },
+    {
+      "name": "music_explorer",
+      "title": "🎧 Music Explorer",
+      "category": "audio",
+      "relative_path": "audio/music_explorer",
+      "readme_path": "audio/music_explorer/README.md",
+      "description": "> **Powered by [Gemini 3 Flash](https://ai.google.dev/gemini-api/docs/audio) — ask anything about any audio file or YouTube video** Music Explorer lets you analyze any audio through natural language. Upload a file or paste a YouTube URL, and ask questions — transcribe lyrics, identify instruments, detect emotion, break down track structure, or describe anyth",
+      "python_files": 1,
+      "file_count": 6,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "music-explorer",
+        "0.1.0",
+        "README.md",
+        "google-genai",
+        "gradio",
+        "yt-dlp",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GEMINI_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 5
+    },
+    {
+      "name": "multimodal_weather_app",
+      "title": "Multimodal Weather App",
+      "category": "multimodal",
+      "relative_path": "multimodal/multimodal_weather_app",
+      "readme_path": "multimodal/multimodal_weather_app/README.md",
+      "description": "> Upload a map image and get live weather — Mistral Small identifies the city via vision, then fetches real-time conditions through native tool calling. This app combines two AI capabilities in a single pipeline: **vision** and **tool calling**. You upload any map image, Mistral Small 4 reads it to identify the city, and then the same model calls a weather t",
+      "python_files": 1,
+      "file_count": 5,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "gradio",
+        "python-weather",
+        "Pillow",
+        "python-dotenv",
+        "langchain-mistralai",
+        "langchain-core"
+      ],
+      "env_keys": [
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Multimodal"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 5
+    },
+    {
+      "name": "browser_automation_agent",
+      "title": "Browser Automation Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/browser_automation_agent",
+      "readme_path": "ai_agents/browser_automation_agent/README.md",
+      "description": "> An AI agent that takes a natural language instruction and autonomously navigates the web to complete it. Browser Automation Agent is a Gradio app that turns plain-English instructions into real browser actions. Describe a task such as _\"Find the latest news about AI agents\"_ and the agent plans a sequence of steps, drives a real Chromium browser to carry t",
+      "python_files": 2,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "browser-use",
+        "playwright",
+        "langchain",
+        "langchain-openai",
+        "gradio",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 4
+    },
+    {
+      "name": "personal_finance_agent",
+      "title": "Personal Finance Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/personal_finance_agent",
+      "readme_path": "ai_agents/personal_finance_agent/README.md",
+      "description": "> Upload a bank statement or transaction CSV, categorize your spending, and ask natural language questions about your finances. Personal Finance Agent is a Streamlit application that ingests transaction CSVs, classifies each row into spending categories with pandas, and stores the results in SQLite. Users ask questions in plain English and receive answers fr",
+      "python_files": 2,
+      "file_count": 8,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "pandas",
+        "langchain",
+        "langchain-openai",
+        "langchain-core",
+        "langgraph",
+        "openai",
+        "python-dotenv",
+        "pymupdf"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "OCR/Documents",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 4
+    },
+    {
+      "name": "multilingual_audio_translator",
+      "title": "Multilingual Audio Translator",
+      "category": "audio",
+      "relative_path": "audio/multilingual_audio_translator",
+      "readme_path": "audio/multilingual_audio_translator/README.md",
+      "description": "> Transcribe speech in any language, translate it with an LLM, and hear the result spoken back in your chosen target language. Multilingual Audio Translator is a Gradio web application that converts spoken audio into translated speech. Users upload an MP3 or WAV file or record directly in the browser. The app transcribes the audio with faster-whisper, detect",
+      "python_files": 4,
+      "file_count": 8,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "faster-whisper",
+        "openai",
+        "gradio",
+        "python-dotenv",
+        "kokoro",
+        "soundfile",
+        "numpy",
+        "torch",
+        "misaki"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Multimodal",
+        "Local-first"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 4
+    },
+    {
+      "name": "cal_scheduling_agent",
+      "title": "Cal Scheduling Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/cal_scheduling_agent",
+      "readme_path": "ai_agents/cal_scheduling_agent/README.md",
+      "description": "> A conversational scheduling assistant that manages Cal.com appointments through natural language — check availability, book, reschedule, and cancel, with automatic timezone handling. Powered by Gemini 3 Flash and Streamlit. Instead of logging into Cal.com and manually navigating availability calendars, this agent lets you ask in plain English — \"what slots",
+      "python_files": 4,
+      "file_count": 9,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "cal-scheduling-agent",
+        "0.1.0",
+        "agno",
+        "google-genai",
+        "streamlit",
+        "requests",
+        "pytz",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GOOGLE_API_KEY",
+        "CALCOM_API_KEY",
+        "CALCOM_EVENT_TYPE_ID"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 3
+    },
+    {
+      "name": "agent_discovery_agent",
+      "title": "Agent Discovery Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/agent_discovery_agent",
+      "readme_path": "ai_agents/agent_discovery_agent/README.md",
+      "description": "> A discovery agent that searches and compares AI agents across multiple registries through a single natural language interface, powered by Gemini 3 Flash and Streamlit. Instead of manually browsing five separate agent registries, this agent lets you ask in plain English — \"find code review agents\", \"show me trading bots on Virtuals\", \"what MCP servers handl",
+      "python_files": 4,
+      "file_count": 10,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "agent-discovery-agent",
+        "0.1.0",
+        "google-adk",
+        "google-genai",
+        "httpx",
+        "streamlit",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "GOOGLE_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 2
+    },
+    {
+      "name": "ai_debate_agent",
+      "title": "AI Debate Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/ai_debate_agent",
+      "readme_path": "ai_agents/ai_debate_agent/README.md",
+      "description": "> Two LLM debaters argue opposing sides of any topic you choose; a judge scores every turn and declares a winner. AI Debate Agent is a multi-agent application that runs structured debates between two language models and an impartial judge. You supply a topic and round count (1 to 5); Debater A argues for, Debater B argues against, and they alternate while re",
+      "python_files": 3,
+      "file_count": 7,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "gradio",
+        "langgraph",
+        "langchain-core",
+        "openai",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 2
+    },
+    {
+      "name": "ai_travel_planning_agent",
+      "title": "AI Travel Planning Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/ai_travel_planning_agent",
+      "readme_path": "ai_agents/ai_travel_planning_agent/README.md",
+      "description": "> Multi-agent travel planner that turns a single natural language request into a complete trip plan with flights, hotels, and a day-by-day itinerary. The AI Travel Planning Agent uses a root Google ADK agent to coordinate three specialist sub-agents — Flight Agent, Hotel Agent, and Itinerary Agent. Each sub-agent independently searches the web in real time, ",
+      "python_files": 3,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "google-adk",
+        "google-genai",
+        "streamlit",
+        "python-dotenv",
+        "tavily-python",
+        "geopy",
+        "nest-asyncio"
+      ],
+      "env_keys": [
+        "GOOGLE_API_KEY",
+        "TAVILY_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 2
+    },
+    {
+      "name": "hotel_finder_agent",
+      "title": "Hotel Finder Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/hotel_finder_agent",
+      "readme_path": "ai_agents/hotel_finder_agent/README.md",
+      "description": "> A conversational hotel search agent that takes natural language queries and finds hotels based on location, dates, guest configuration, price range, star rating, and amenities. Powered by qwen3.6-flash via Orq.ai and the Trivago MCP Server. Describe where you want to stay in plain English and the agent handles the rest. It uses the Trivago MCP Server to re",
+      "python_files": 3,
+      "file_count": 8,
+      "dependency_files": [
+        "pyproject.toml",
+        "uv.lock"
+      ],
+      "dependencies": [
+        "hotel-finder-agent",
+        "0.1.0",
+        "openai",
+        "mcp",
+        "google-adk",
+        "streamlit",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "средняя",
+      "score": 2
+    },
+    {
+      "name": "langchain_data_agent",
+      "title": "LangChain Data Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/langchain_data_agent",
+      "readme_path": "ai_agents/langchain_data_agent/README.md",
+      "description": "> Query the Chinook SQLite database in plain English through a conversational Streamlit chat. LangChain Data Agent turns natural language questions into safe, read-only SQL against the bundled Chinook music store database. A LangGraph workflow orchestrates schema discovery, query generation, validation, and execution, then returns a clear natural-language an",
+      "python_files": 2,
+      "file_count": 7,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "langchain",
+        "langchain-community",
+        "langchain-openai",
+        "langgraph",
+        "openai",
+        "sqlalchemy",
+        "plotly",
+        "pandas",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "ORQ_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 2
+    },
+    {
+      "name": "multi_agent_coding_assistant",
+      "title": "Multi-Agent Coding Assistant",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/multi_agent_coding_assistant",
+      "readme_path": "ai_agents/multi_agent_coding_assistant/README.md",
+      "description": "> A Streamlit app where three specialized AI agents collaborate to plan, write, review, and refine Python code from a single natural-language task description. Multi-Agent Coding Assistant orchestrates a four-stage pipeline powered by Mistral AI. You describe what you want built; a Planner Agent structures the approach, a Coder Agent writes the first draft, ",
+      "python_files": 2,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "langchain",
+        "langchain-mistralai",
+        "langchain-core",
+        "python-dotenv"
+      ],
+      "env_keys": [
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 2
+    },
+    {
+      "name": "multi_agent_financial_analyst",
+      "title": "🎯 Multi-Agent AI Financial Analyst",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/multi_agent_financial_analyst",
+      "readme_path": "ai_agents/multi_agent_financial_analyst/README.md",
+      "description": "A powerful multi-agent system that performs comprehensive stock analysis and generates detailed financial reports. - Stock Analysis Agent: Performs thorough analysis of stocks using fundamental and technical indicators - Report Writing Agent: Transforms analysis into comprehensive, reader-friendly reports",
+      "python_files": 2,
+      "file_count": 5,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "crewai",
+        "streamlit",
+        "python-dotenv",
+        "pydantic",
+        "yfinance",
+        "pandas",
+        "plotly"
+      ],
+      "env_keys": [],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents",
+        "Business MVP"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 2
+    },
+    {
+      "name": "smolagents_code_agent",
+      "title": "Smolagents Code Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/smolagents_code_agent",
+      "readme_path": "ai_agents/smolagents_code_agent/README.md",
+      "description": "> A real-time AI agent that takes any natural language task, reasons through it with a think-act-observe loop, and streams every step live in a Gradio UI. Smolagents Code Agent wires together HuggingFace's **smolagents** `CodeAgent` and **Mistral Small** (via LiteLLM) into a Gradio web app. You type a task, the agent writes and executes Python code using Duc",
+      "python_files": 2,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "smolagents",
+        "gradio",
+        "python-dotenv",
+        "duckduckgo-search",
+        "wikipedia",
+        "ddgs"
+      ],
+      "env_keys": [
+        "MISTRAL_API_KEY"
+      ],
+      "ui": [
+        "Gradio"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 2
+    },
+    {
+      "name": "eagle_eye",
+      "title": "🦅 Eagle Eye",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/eagle_eye",
+      "readme_path": "ai_agents/eagle_eye/README.md",
+      "description": "AI-powered GitHub PR review agent using [OpenClaw](https://openclaw.dev), MiniMax M2.7, and GitHub MCP. Triggered via Telegram. **Eagle Eye** is a Telegram-triggered code review assistant that analyzes GitHub pull requests and delivers structured feedback directly to your chat.",
+      "python_files": 0,
+      "file_count": 5,
+      "dependency_files": [],
+      "dependencies": [],
+      "env_keys": [],
+      "ui": [],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 1
+    },
+    {
+      "name": "hacker_news_newsletter_agent",
+      "title": "Hacker News Newsletter Agent",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/hacker_news_newsletter_agent",
+      "readme_path": "ai_agents/hacker_news_newsletter_agent/README.md",
+      "description": "> Fetch the latest tech stories from Hacker News, summarise them with Gemma 4, and deliver a polished HTML newsletter straight to your inbox. Hacker News Newsletter Agent is a Streamlit app that automates the full newsletter pipeline: it pulls the 10 most recent tech stories from Hacker News, scrapes the full article content, generates a clean structured HTM",
+      "python_files": 2,
+      "file_count": 6,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "streamlit",
+        "trafilatura",
+        "google-genai",
+        "python-dotenv",
+        "requests"
+      ],
+      "env_keys": [
+        "GOOGLE_API_KEY",
+        "GMAIL_ADDRESS",
+        "GMAIL_APP_PASSWORD"
+      ],
+      "ui": [
+        "Streamlit"
+      ],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 1
+    },
+    {
+      "name": "daily-news-digest",
+      "title": "Daily AI News Digest",
+      "category": "ai_agents",
+      "relative_path": "ai_agents/daily-news-digest",
+      "readme_path": "ai_agents/daily-news-digest/README.md",
+      "description": "Automated daily digest from 92 Karpathy-curated tech blogs, delivered to Telegram at 8 AM every morning. MiniMax M2.7 scores every article fetched in the last 24 hours and picks the 3 most significant stories. 92 RSS Feeds → Fetch → Filter 24h → MiniMax M2.7 scores → Top 3 articles → Format → Telegram",
+      "python_files": 2,
+      "file_count": 9,
+      "dependency_files": [
+        "requirements.txt"
+      ],
+      "dependencies": [
+        "feedparser",
+        "python-dotenv",
+        "requests"
+      ],
+      "env_keys": [
+        "MINIMAX_API_KEY",
+        "TELEGRAM_BOT_TOKEN",
+        "TELEGRAM_CHAT_ID"
+      ],
+      "ui": [],
+      "tags": [
+        "Agents"
+      ],
+      "recommended_reason": "",
+      "complexity": "низкая",
+      "score": 0
+    }
+  ]
+}

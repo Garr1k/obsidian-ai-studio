@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Runtime state
+.runtime/
+logs/
+*.log
+
+# Local source checkout from upstream
+# The upstream project is cloned on demand with scripts/setup_source_repo.py.
+vendor/
+
+# Generated local artifacts
+artifacts/*/manifest.json
+artifacts/*/*-smoke-test*.md
+artifacts/*/*-final-smoke-test*.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build outputs
+dist/
+build/
+coverage/
+htmlcov/
